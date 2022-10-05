@@ -101,6 +101,8 @@ Add a field to display next to the tasks shown in the Chart. Possible to add mul
 
 ***
 
+**All buckets:**
+
 ![image](https://user-images.githubusercontent.com/82056309/194145334-87ff8374-0368-45e3-a87d-124b3531837a.png)
 
 ![image](https://user-images.githubusercontent.com/82056309/194145395-07cf3e8a-e795-4353-961f-f4c9bed79577.png)
