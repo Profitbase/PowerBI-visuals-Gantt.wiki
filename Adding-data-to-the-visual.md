@@ -1,5 +1,5 @@
 
-You add data to the visual by dragging and dropping fields from the Power BI data model onto the different buckets. 
+### You add data to the visual by dragging and dropping fields from the Power BI data model onto the different buckets. 
 
 
 ***
