@@ -3,3 +3,5 @@
     * [Using premium features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features)
     * [Video tutorials](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Video-tutorials)
 * [Security](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Security)
+* [Adding Data to the Visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Adding-data-to-the-visual)
+* [Column Options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options)
