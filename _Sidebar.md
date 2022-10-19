@@ -6,3 +6,4 @@
 * [Adding Data to the Visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Adding-data-to-the-visual)
 * [Column Options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options)
 * [Chart Options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Options)
+* [Data Grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Grid)
