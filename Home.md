@@ -12,3 +12,4 @@
 * [Chart Options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Options)
 * [Data Grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Grid)
 * [Timelines](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Timelines)
+* [Chart Colors](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Colors)
