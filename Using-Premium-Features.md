@@ -1,7 +1,18 @@
-Purchase licenses directly through Microsoft AppSource here.
+### Purchasing and assigning Licenses
 
-For larger organizations, you can contact us about an enterprise license by contacting us here.
+* Purchase licenses directly through Microsoft AppSource [here](https://appsource.microsoft.com/en-us/marketplace/checkout/profitbase.profitbasegantt?exp=ubp8&tab=Overview).
+
+
+* Learn how to assign licenses [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/licensing-faq#how-do-we-assign-the-licenses-).
+
+
+
+
 ***
+
+
+### For larger organizations, wanting an Enterprise License: Contact us at pbi.visuals@profitbase.com
+
 
 
 Add the license key to the visual by:
