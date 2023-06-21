@@ -6,4 +6,5 @@ Shows relevant information for each task. Each additional field added to this bu
 ![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/5a838100-a282-41ba-8e40-7aec06bc0215)
 
 
-_From version 1.1:_Supports columns and measures.
+_From version 1.1_ 
+Supports columns and measures.
