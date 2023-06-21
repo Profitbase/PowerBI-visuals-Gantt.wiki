@@ -58,6 +58,16 @@ Milestones will show as a shape on a specific date. Shape can be set in the form
 
 ***
 
+**Milestone details:**
+
+Fields added here will be used as either Milestone Label or Milestone ToolTip.
+Select how you want to display it in the format pane.
+
+![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/018a3d0b-cbf2-4cdc-bdd5-bdf7335a97d7)
+
+
+
+***
 
 **Additional Columns:**
 
@@ -103,6 +113,7 @@ Add a field to display next to the tasks shown in the Chart. Possible to add mul
 
 **All buckets:**
 
-![image](https://user-images.githubusercontent.com/82056309/194145334-87ff8374-0368-45e3-a87d-124b3531837a.png)
+![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/b629edea-04d8-467e-b24d-007c4b129ce1)
 
-![image](https://user-images.githubusercontent.com/82056309/194145395-07cf3e8a-e795-4353-961f-f4c9bed79577.png)
+
+![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/1b63364b-e0a9-457e-987f-0851f57c1a5d)
