@@ -5,7 +5,7 @@ Enter this menu by selecting the three ellipsis in the top right corner and sele
 The options are explained on separate wiki-pages:
 
 * [Group columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Group-Columns)
-* Events
-* Conditional Formatting
-* Days off
-* Custom Date Filters
+* [Events](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events)
+* [Conditional Formatting](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditional-Formatting)
+* [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
+* [Custom Date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters)
