@@ -16,4 +16,4 @@ The data for this looks like the following:
 
 Milestones can be formatted in the format pane:
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/8e6cd6b5-5da2-4224-b587-f531ba8e19f8)
+![image](https://github.com/user-attachments/assets/98e76dba-ae8c-473d-b0fc-ac352521bc49)
