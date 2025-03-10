@@ -16,4 +16,4 @@ The data for this looks like the following:
 
 Milestones can be formatted in the format pane:
 
-![image](https://github.com/user-attachments/assets/98e76dba-ae8c-473d-b0fc-ac352521bc49)
+![image](https://github.com/user-attachments/assets/6ca0ff27-ce5c-4db8-892f-a9668bdf2713)
