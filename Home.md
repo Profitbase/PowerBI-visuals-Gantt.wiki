@@ -14,3 +14,4 @@
 * [Timelines](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Timelines)
 * [Chart Colors](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Colors)
 * [Data Label](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Label)
+* [Copy data from grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Copy-data-from-grid)
