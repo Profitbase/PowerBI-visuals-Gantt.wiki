@@ -1,11 +1,26 @@
 **Set:**
 * Font family
 * Row hight
-* Grid On/Off
+* Default expand rows
+* Set default expansion level
+* Grid ON/OFF
+* Timeline grid ON/OFF
 * Grid Color
+* Timeline Grid Color
+* Timeline grid weights
+
+* Multi Taskbar ON/OFF
+
+***
+**Default expand rows:**
+
+Set this to the level you want your hierarchy to be expanded to upon opening the report. If it's set to 0, the hierarchy will always show fully collapsed when opening the report page.
+
+![image](https://github.com/user-attachments/assets/eb7ddb9a-efd4-4a00-b626-c2257a64879d)
 
 
 ***
+**Font type and row hight **
 
 **_Arial, Rows 32 pixles hight, Grid On, Default:_**
 ![image](https://user-images.githubusercontent.com/82056309/194159886-698ff62c-0e7e-40e4-b48b-d8d7dc4c2f74.png)
@@ -15,4 +30,9 @@
 
 ![image](https://user-images.githubusercontent.com/82056309/194161031-e7c6ce90-898e-4a88-933f-73b0bdbc575c.png)
 
+***
+
+**Only Timeline Grid ON:**
+
+![image](https://github.com/user-attachments/assets/07d2890a-81cd-433c-a936-cdaea7cdb3ed)
 
