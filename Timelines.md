@@ -1,8 +1,8 @@
 ## Timeline - the top part above the chart:
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/5771f18a-ad80-4f11-bd97-8ac96ea140ae)
+![image](https://github.com/user-attachments/assets/c565d9be-a8bd-4dc0-95c4-9123cbb087fd)
 
-## There's settings here.
+## It's settings here.
 
 ![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/54b27c43-51da-4695-87f4-ce25260169af)
 
@@ -22,20 +22,21 @@ Here the weekday is changed to Sunday:
 
 
 
-Zoom Level:
+**Zoom Level:**
 
 Turn this option on, and you will be able to chose a default zoom
 
 ![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/91b7767f-080e-4f15-bb1b-d814b3ecc01f)
 
-Default Value for zoom level:
+**Default Value for zoom level:**
 
 Let you set a zoom level that will be the default level everytime someone opens your report.
 
 
-Header Formatting:
+**Header Formatting:**
 
 The remaining options let you format the timeline header. Select header hight, background color, font color, and font size. There are separate options for the top header and the bottom header. 
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/4f25c5c5-1e4e-473d-8783-7bce3401cf84)
+![image](https://github.com/user-attachments/assets/2a8a8ad0-ef25-4cf1-b9da-bba2d35f32c4)
+
 
