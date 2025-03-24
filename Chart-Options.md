@@ -36,3 +36,19 @@ Set this to the level you want your hierarchy to be expanded to upon opening the
 
 ![image](https://github.com/user-attachments/assets/07d2890a-81cd-433c-a936-cdaea7cdb3ed)
 
+*** 
+**Multi Taskbar**
+
+With this option turned ON, a collapsed parent bar will show any gaps if there are any for the underlying child bars.
+
+Expanded, you see the parent is showing from the first start date to the last end date of it's children.
+![image](https://github.com/user-attachments/assets/a7bcbbaa-c947-405f-8014-c1059dcd1e5d)
+
+Collapsed, if Multi Taskbar is turned ON, the parent will show this gap:
+![image](https://github.com/user-attachments/assets/1d1c36e9-cc12-438d-8bab-0e8a4f1e8325)
+
+With this option turned OFF, it will show as a solid bar, ignoring the gap:
+![image](https://github.com/user-attachments/assets/14c33605-944f-4834-8626-3687cf43bdde)
+
+
+
