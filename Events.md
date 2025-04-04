@@ -16,7 +16,15 @@ Event Ranges:
 
 ![image](https://github.com/user-attachments/assets/1a9d758c-8091-4f0e-85e6-9a7528e4f807)
 
-The events and event ranges can be formatted in the format pane:
+### The events and event ranges can be formatted in the format pane, and it's position can be selected:
 
 ![image](https://github.com/user-attachments/assets/851c4323-1901-4e7f-b582-04846b9826a4)
 
+By default, events are showing behind the taskbars:
+
+![image](https://github.com/user-attachments/assets/9982d74a-d4f2-475a-a7d8-bba529015b92)
+
+
+It can be set to show in front of taskbars:
+
+![image](https://github.com/user-attachments/assets/e7ffc97d-f2f2-4f2a-ac9c-d9efe14ab703)
