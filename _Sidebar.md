@@ -19,7 +19,7 @@
 * [Tooltip](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Tooltip-%E2%80%90-Reportpage) 
 * [Ragged Hierarchy](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Ragged-Hierarchy) 
 * [Today line](test) 
-* [Date Format](test) 
+* [Date Format](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Date-Format) 
 * [Web URL](test) 
 * [Event Marker and Event Ranges](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events) 
 * [Milestone](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Milestones) 
