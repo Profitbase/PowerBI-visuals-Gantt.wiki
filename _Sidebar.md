@@ -32,7 +32,7 @@
 * [Copy data from grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Copy-data-from-grid)
 
 * [Dependency offset](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Manual-dependencies)
-* [Edit Mode - custom options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Copy-data-from-grid)
+* [Edit Mode - custom options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Edit-Mode-‐-custom-options)
     * [Group columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Group-Columns)
     * [Events](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events)
     * [Conditional Formatting](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditional-Formatting)
