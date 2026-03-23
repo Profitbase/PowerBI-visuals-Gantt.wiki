@@ -11,7 +11,7 @@ These will then show as following:
 
 Labels can be formatted in the format pane:
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/0bc7319f-a28c-433e-9bdf-f09f4b3f0642)
+![image](https://github.com/user-attachments/assets/c0d4d555-5a4a-46d8-b98a-fe225f136460)
 
 
 The data used in this example:
