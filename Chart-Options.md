@@ -8,8 +8,8 @@
 * Grid Color
 * Timeline Grid Color
 * Timeline grid weights
-
 * Multi Taskbar ON/OFF
+* Show 100% as max *(available from v3.1)*
 
 ***
 **Default expand rows:**
@@ -50,5 +50,7 @@ Collapsed, if Multi Taskbar is turned ON, the parent will show this gap:
 With this option turned OFF, it will show as a solid bar, ignoring the gap:
 ![image](https://github.com/user-attachments/assets/14c33605-944f-4834-8626-3687cf43bdde)
 
+*** 
+**Show 100% as max** *(available from v3.1)*
 
-
+When enabled, progress exceeding 100% is capped at 100% in the tooltip.
