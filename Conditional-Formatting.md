@@ -1,6 +1,7 @@
 Conditional formatting option is found in Edit Mode:
 
-![image](https://github.com/user-attachments/assets/83738d8a-d8b5-4963-942e-3881b36a7d7c)
+![image](https://github.com/user-attachments/assets/72a1a4c0-b252-4ffe-9b87-a8c25fc675db)
+
 
 1. Give the rule a name
 2. Select the rule color you want apply
@@ -10,9 +11,11 @@ Conditional formatting option is found in Edit Mode:
 6. Add the condition(s). All fields used in the visual can be used in the conditions.
 7. Save, and the rule is applied.
 
-In the example below, the ruleset "Anders" is set to apply a yellow color to the child levels, in the data grid, to the columns named _Manager_ and _Grouping_. The yellow color should be applied to the background color of these columns where the Manager-field contains the name "Anders".
+In the example below, the ruleset "Anders" is set to apply a yellow color to the TaskName level, in the data grid, to the column named _Manager_. The yellow color should be applied to the background color of this column where the Manager-field contains the name "Anders".
 
-![image](https://github.com/user-attachments/assets/9f1aae50-30ac-4164-b9a8-ccd6ba638da0)
+*Note: The 'Custom' Rule for Hierarchy Level is included from version 3.1.*
+
+![image](https://github.com/user-attachments/assets/9805bb5a-02ff-474b-8faa-fbcca7a952a7)
 
 
 Another option is to create a color scale:
