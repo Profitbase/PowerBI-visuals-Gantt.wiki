@@ -38,3 +38,6 @@
     * [Conditional Formatting](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditional-Formatting)
     * [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
     * [Custom Date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters)
+    * [Expand/Collapse All](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Expand-Collapse-All)
+
+
