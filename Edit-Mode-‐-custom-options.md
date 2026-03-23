@@ -10,6 +10,9 @@ The options are explained on separate wiki-pages:
 * [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
 * [Custom Date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters)
 
-You can set the number of rows you want to show when you are in Edit Mode in the EditMode Options in the format pane. This will not affect the report for end users, but will be faster to work with for large reports. In the example below we only show one row + all its children. 
+### Limit rows count
+*Available from version 3.1*
+
+You can set the number of rows you want to show when you are in Edit Mode in the EditMode Options in the format pane. This will not affect the report for end users, but will be faster to work with for large reports. In the example below we only show the first parent row + all its children. 
 
 ![image](https://github.com/user-attachments/assets/64181574-93ef-41ef-8489-ce895c0ae75b)
