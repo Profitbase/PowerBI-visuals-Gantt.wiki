@@ -7,8 +7,7 @@ Add a field to this bucket to specify the duration of a task. The field must be 
 
 Specify type of duration in the format pane:
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/45e58cd8-40eb-4979-9830-fccce01362a9)
-
+![image](https://github.com/user-attachments/assets/6d2d8b2d-f7a6-41f0-8140-25e520ac6643)
 
 * Seconds
 * Minutes
@@ -16,4 +15,8 @@ Specify type of duration in the format pane:
 * Weeks
 * Months
 * Years
+
+**Include Last Day** *(Available from v3.1)*
+
+Enable this to include the last date in the duration calculation.
 
