@@ -21,7 +21,6 @@ Focus time set to May 12th 2025 will give you this focus view when you open the 
 
 **Period before/after today:**
 
-![image](https://github.com/user-attachments/assets/65a720ea-6a56-44dd-9774-b989196346cd)
-
+![image](https://github.com/user-attachments/assets/549aa1b6-684f-483f-b3f9-58bb573955e1)
 
 ![image](https://github.com/user-attachments/assets/340b8291-ebd7-4703-adbc-4dabb2fc1fc1)
