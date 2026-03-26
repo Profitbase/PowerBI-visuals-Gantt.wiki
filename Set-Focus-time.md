@@ -24,3 +24,11 @@ Focus time set to May 12th 2025 will give you this focus view when you open the 
 ![image](https://github.com/user-attachments/assets/549aa1b6-684f-483f-b3f9-58bb573955e1)
 
 ![image](https://github.com/user-attachments/assets/340b8291-ebd7-4703-adbc-4dabb2fc1fc1)
+
+### Set Scroll Positions
+*Available from version 3.1*
+
+You can now use the current view as the scroll position when zooming in/out. Simply select "Last Saved Position" in the Scroll Position dropdown. 
+
+![image](https://github.com/user-attachments/assets/67564f7d-a074-4406-9bc1-a4afca7c0130)
+
