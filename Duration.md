@@ -17,7 +17,7 @@ Specify type of duration in the format pane:
 * Years
 
 ### Include Last Day
-*(Available from v3.1)*
+*Available from v3.1*
 
 Enable this to include the last date in the duration calculation.
 
