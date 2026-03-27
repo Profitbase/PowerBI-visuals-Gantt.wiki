@@ -25,10 +25,9 @@ Focus time set to May 12th 2025 will give you this focus view when you open the 
 
 ![image](https://github.com/user-attachments/assets/340b8291-ebd7-4703-adbc-4dabb2fc1fc1)
 
-### Set Scroll Positions
+### Set Default Scroll Position
 *Available from version 3.1*
 
-You can now use the current view as the scroll position when zooming in/out. Simply select "Last Saved Position" in the Scroll Position dropdown. 
+You can now set the default scroll position to be at the start of the chart. Simply select "Start of the chart" in the Scroll Position dropdown. 
 
-![image](https://github.com/user-attachments/assets/67564f7d-a074-4406-9bc1-a4afca7c0130)
-
+![image](https://github.com/user-attachments/assets/1ce22549-13d0-40ce-94a8-d5d3f846028e)
