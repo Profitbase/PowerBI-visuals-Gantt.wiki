@@ -159,12 +159,20 @@ Custom Date Filters allow you to add predefined date ranges to a dropdown menu o
 ---
 ## 8. Licensing, Security & Hosting
 ### Is my project data secure? Does the visual send data externally?
-Yes. The Profitbase Gantt Chart visual is **Microsoft Certified**. It undergoes automated and manual testing by Microsoft to guarantee that it **does not access external network services or resources**. 
+The Profitbase Gantt Chart visual is **Microsoft Certified**. It undergoes automated and manual testing by Microsoft to guarantee that it **does not access external network services or resources**. 
 The visual runs inside an isolated iframe sandbox within Power BI. It operates strictly on a **push model**: Power BI pushes data and settings to the visual, and the visual renders it entirely locally. It cannot connect to the internet, write to external databases, or transmit project data.
 ### Why do I see a watermark on the visual, and how do I remove it?
-A watermark overlay appears if you configure premium features (like custom date filters, column groupings, or manual dependencies) without entering a valid license key. 
-To remove the watermark, you must input a license key purchased via Microsoft AppSource or obtained directly from Profitbase.
-### How do I purchase, assign, and apply a license key?
-1. Purchase licenses from Microsoft AppSource or contact `pbi.visuals@profitbase.com` for an Enterprise license.
-2. Assign seats to users through the Microsoft Admin Portal if purchased via AppSource.
-3. Select the Gantt visual in your report, open the Format Pane, go to the **License** card, and paste your license key into the **License key** input field.
+A watermark overlay appears if you configure premium features (like custom date filters, column groupings, or manual dependencies) without having a valid license for the user accessing the report.
+To remove the watermark, you must purchase a license via Microsoft AppSource or directly from Profitbase.
+### How do I purchase, assign, and apply a license?
+
+There are two licensing paths depending on how you purchased the visual:
+
+#### Path A: Purchased via Microsoft AppSource (Self-Service)
+1. **Purchase**: Buy user licenses directly from [Microsoft AppSource](https://marketplace.microsoft.com/en-us/checkout/profitbase.profitbasegantt?tab=overview).
+2. **Assign**: Assign seats to users through the [Microsoft 365 Admin Center](https://admin.cloud.microsoft/) under **Billing > Licenses**.
+3. **Apply**: No license key is required. Microsoft handles licensing natively; users simply need to be logged into Power BI with their assigned account.
+
+#### Path B: Purchased directly from Profitbase (Enterprise or Embedded)
+1. **Purchase**: Contact us at `pbi.visuals@profitbase.com` to purchase an Enterprise Site or Embedded license.
+2. **Apply Key**: Select the visual on your Power BI report canvas, navigate to the **Format Pane**, expand the **License** card, and paste your provided key into the **License key** field.
