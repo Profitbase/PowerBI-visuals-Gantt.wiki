@@ -9,7 +9,6 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 ### ![](https://img.shields.io/badge/-_-0E2A47?style=flat-square) &nbsp;Getting started
 - [Getting the visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Getting-the-visual)
 - [Using premium features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features)
-- [Licenses (AppSource or key)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Licenses----AppSource-or-License-key)
 - [Video tutorials](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Video-tutorials)
 - [Security](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Security)
 
