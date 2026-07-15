@@ -11,7 +11,6 @@
 * `dd-MM-yyyy`
 * `MM-dd-yy`
 * `MM-dd-yyyy`
-* `dd.MM.yy`
 * `dd.MM.yyyy`
 * `MM.dd.yy`
 * `MM.dd.yyyy`
