@@ -21,7 +21,7 @@ In the example below, the ruleset "Anders" is set to apply a yellow color to the
 Another option is to create a color scale:
 
 1. Give the color scale rule a name
-2. Select the field you want to base the color scale on (cannot be a field formatted as sting)
+2. Select the field you want to base the color scale on (cannot be a field formatted as string)
 3. Select the where formatting should be applied (Data grid, Taskbars, Milestones)
 4. Select what it should be formatted to (for Data grid, the options are Font color and background color).
 5. Select the type of color scheme
