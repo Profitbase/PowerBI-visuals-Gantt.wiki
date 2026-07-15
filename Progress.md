@@ -19,7 +19,7 @@ The **Progress Base** bucket accepts:
 #### How this changes behavior:
 * **For Parent Rows (Weighting):** A task with higher effort carries more weight. For example, if a heavy "Design" task represents 80 hours and a quick "Review" task represents 20 hours, the completed progress of the Design task will count four times as much toward the parent phase's total progress.
 * **For Child Rows (Switch):** Progress base acts as an on/off switch for child tasks. Any task with a zero or blank base value will always render at **0%** progress, regardless of its value in the main Progress bucket.
-> ⚠️ **Important Limitation:** Once you bind any field to the Progress Base bucket, calendar duration is ignored across the entire visual. If a specific task has a blank or missing base value, it will not fall back to using its duration; it will simply display as 0% complete and will be excluded from the parent row's calculations.
+> ⚠️ **Important Limitation:** Once you bind any field to the Progress Base bucket, calendar duration is ignored as the progress base across the entire visual. If a specific task has a blank or missing base value, it will not fall back to using its duration; it will simply display as 0% complete and will be excluded from the parent row's calculations.
 
 
 ### Capping Progress Values (Show 100% as max)
