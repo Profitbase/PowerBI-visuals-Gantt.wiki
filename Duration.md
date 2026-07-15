@@ -12,6 +12,7 @@ Specify type of duration in the format pane:
 * Seconds
 * Minutes
 * Hours
+* Days
 * Weeks
 * Months
 * Years
