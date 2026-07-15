@@ -5,7 +5,6 @@
 
 - [Getting the visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Getting-the-visual)
 - [Using premium features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features)
-- [Licenses](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Licenses----AppSource-or-License-key)
 - [Video tutorials](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Video-tutorials)
 - [Security](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Security)
 
