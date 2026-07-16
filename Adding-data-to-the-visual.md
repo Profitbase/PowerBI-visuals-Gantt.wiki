@@ -6,7 +6,7 @@ You add data to the visual by dragging and dropping fields from the Power BI dat
 | | [Start Date](#start-date) | `Date / DateTime` | **Yes** | Sets the beginning (left edge) of the taskbar |
 | | [End Date](#end-date) | `Date / DateTime` | **Optional** | Sets the end (right edge) of the taskbar (requires Duration if empty) |
 | | [Duration](#duration) | `Numeric / Integer` | **Optional** | Defines task length (requires End Date if empty) |
-| **2. Progress** | [Progress](#progress) | `Numeric (0–100)` | No | Draws progress completion fill inside the taskbars |
+| **2. Progress** | [Progress](#progress) | `Numeric (0–1)` | No | Draws progress completion fill inside the taskbars |
 | | [Progress Base](#progress-base) | `Numeric / Date` | No | Defines baseline comparison values for progress percentages |
 | **3. Baselines & Milestones** | [Planned Start / End Date](#planned-start-and-end-date) | `Date / DateTime` | No | Draws thin orange baseline bars under taskbars for plan vs. actual |
 | | [Milestones](#milestones) | `Date / DateTime` | No | Places milestone shapes (diamonds, circles) on specific dates |
@@ -64,7 +64,7 @@ An alternative to using an *End Date*. If your task starts at the *Start Date* a
 `Expected Type: Numeric`
 
 Add a field here to display progress fills inside the taskbars on the chart.
-* _Field must be a value between 0 and 100 (or a decimal between 0.0 and 1.0, which scales automatically)._
+* _Field must be a value between 0 and 1._
 
 ![image](https://user-images.githubusercontent.com/82056309/194149456-61f5dc94-a9b7-46bb-ace8-893f78dba861.png)
 
