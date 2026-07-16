@@ -16,7 +16,7 @@ Adding date fields to the **Planned Start Date** and **Planned End Date** bucket
 
 ***
 
-### Format pane options:
+## Format pane options:
 
 ![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/d980d651-2ee3-4c60-9edc-463840f379e8)
 
