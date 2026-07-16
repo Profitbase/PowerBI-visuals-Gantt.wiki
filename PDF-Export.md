@@ -15,6 +15,11 @@ The **PDF export** feature allows you to export your entire Gantt chart—includ
 
 ![The toolbar with the PDF export button next to the collapse / expand and zoom buttons.](https://github.com/user-attachments/assets/1aabb0a9-9691-47df-a82c-b9eb855f4f04)
 
+> [!TIP]
+> Click the image below to download the full-resolution Gantt Chart PDF. The export is from the example above.
+
+[![Click to view full PDF document](https://github.com/user-attachments/assets/77edc92e-b48e-4e35-aeda-ee553d080821)](https://github.com/user-attachments/files/30088562/powerBiVisualsGanttDF45C9AD71594918A1FE8463F5F57380_GanttChart_2026-07-16.pdf)
+
 ---
 
 ## Key Benefits
@@ -23,11 +28,6 @@ The **PDF export** feature allows you to export your entire Gantt chart—includ
 - **Exports All Rows**: Every row in your project is exported, including those currently scrolled out of view.
 - **Timeline Preservation**: The PDF maintains the exact Year / Month / Week / Day scale active on your screen.
 - **Maintains Styling**: The export preserves your custom bar colors, milestone shapes, grid formatting, and markers (such as days-off, today line, and baselines).
-
-> [!TIP]
-> Click the image below to download the full-resolution Gantt Chart PDF.
-
-[![Click to view full PDF document](https://github.com/user-attachments/assets/77edc92e-b48e-4e35-aeda-ee553d080821)](https://github.com/user-attachments/files/30088562/powerBiVisualsGanttDF45C9AD71594918A1FE8463F5F57380_GanttChart_2026-07-16.pdf)
 
 ---
 
