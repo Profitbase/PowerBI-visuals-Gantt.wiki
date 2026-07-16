@@ -22,7 +22,7 @@ Adding date fields to the **Planned Start Date** and **Planned End Date** bucket
 
 Under the **Baselines** card in the Format pane, you have the following controls to style your baselines:
 
-* **Fill Color:** Sets the interior color of the baseline bar. If not set, it defaults to an orange-brown shade. To clear a custom color and revert to default, open the color picker and select the empty swatch.
+* **Fill Color:** Sets the interior color of the baseline bar. If not set, it defaults to an orange-brown shade.
 * **Border Color:** Sets the color of the thin outline around the baseline bar to help it stand out against the background.
 * **Reset to default:** Instantly clears all custom colors in the card and restores the default styling.
 
