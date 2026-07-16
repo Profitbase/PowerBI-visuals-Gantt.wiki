@@ -31,7 +31,7 @@ The **PDF export** feature allows you to export your entire Gantt chart—includ
 
 ---
 
-## Tips & Licensing
+## Tips
 
 ### Optimizing Wide Timelines
 For very wide timelines, click **Zoom To Fit** on the toolbar before exporting. This ensures the timeline scale is readable when fitted onto a single page.
