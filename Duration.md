@@ -1,24 +1,36 @@
-This is an alternative to End date.
+The **Duration** settings card in the Format pane allows report authors to control how task duration values are computed, aggregated, and displayed across the Gantt grid and timeline.
 
-Add a field to this bucket to specify the duration of a task. The field must be formatted as a number.
+If you map a numerical field in the **Duration** data bucket (instead of or alongside an *End Date*), the visual uses these settings to calculate your timeline taskbars.
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/0a4ae5dc-43b3-4c4c-ad99-a3eea74a35f9)
+![Duration data bucket in the Build visual pane](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/0a4ae5dc-43b3-4c4c-ad99-a3eea74a35f9)
 
+---
 
-Specify type of duration in the format pane:
+## Duration Options
 
-![image](https://github.com/user-attachments/assets/6d2d8b2d-f7a6-41f0-8140-25e520ac6643)
+You can customize your duration layout and arithmetic under the **Duration** card in the Format pane.
 
-* Seconds
-* Minutes
-* Hours
-* Days
-* Weeks
-* Months
-* Years
+![Duration settings in the Format pane](https://github.com/user-attachments/assets/6d2d8b2d-f7a6-41f0-8140-25e520ac6643)
 
 ### Include Last Day
-*Available from v3.1*
+Toggle this switch to **On** to include the final date as a full day in duration math.
+* **Off (Default):** A task starting on Monday and ending on Friday is calculated as **4 days**.
+* **On:** A task starting on Monday and ending on Friday is calculated as **5 days** (treating the end date as a full working day).
 
-Enable this to include the last date in the duration calculation.
+### Unit
+Select the timescale unit used to calculate and display task lengths. Available units include:
+* *Seconds*
+* *Minutes*
+* *Hours*
+* *Days*
+* *Weeks*
+* *Months*
+* *Years*
 
+### Calculation method
+Choose how duration is calculated and aggregated for parent (group) rows:
+* **Start to End:** Calculates parent row duration as the simple chronological span from the earliest child task's start date to the latest child task's end date.
+* **Sum of children:** Aggregates parent duration as the mathematical sum of the duration values of all its direct child tasks. This is useful for tracking total person-hours or total effort spent across multiple parallel tasks.
+
+### Exclude blanks
+Toggle this switch to **On** to ignore tasks with empty or null duration values when aggregating parent row durations (especially when using the *Sum of children* calculation method).
