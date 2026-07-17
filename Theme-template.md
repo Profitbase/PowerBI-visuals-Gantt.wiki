@@ -1,3 +1,11 @@
+This template allows you to define default formatting and style properties for the Profitbase Gantt Chart visual using Power BI's custom report theme JSON file. By adding these properties to your theme, you can ensure consistency in colors, font sizes, toggle states, and column widths across all Gantt charts in your organization's reports.
+
+---
+
+## Custom Theme JSON Template
+
+Copy the JSON structure below and paste it into your Power BI `.json` theme file under the `"visualStyles"` root property. Replace `"#someColor"` with your brand's hex color codes:
+
 ```
 {
   "name": "My Theme",
