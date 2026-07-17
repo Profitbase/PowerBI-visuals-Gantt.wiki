@@ -27,10 +27,10 @@ Select the timescale unit used to calculate and display task lengths. Available 
 * *Months*
 * *Years*
 
-### Calculation method
+### Calculation method (_available from v3.2_)
 Choose how duration is calculated and aggregated for parent (group) rows:
 * **Start to End:** Calculates parent row duration as the simple chronological span from the earliest child task's start date to the latest child task's end date.
 * **Sum of children:** Aggregates parent duration as the mathematical sum of the duration values of all its direct child tasks. This is useful for tracking total person-hours or total effort spent across multiple parallel tasks.
 
-### Exclude blanks
+### Exclude blanks (_available from v3.2_)
 Toggle this switch to **On** to ignore tasks with empty or null duration values when aggregating parent row durations (especially when using the *Sum of children* calculation method).
