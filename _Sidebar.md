@@ -1,4 +1,4 @@
-### [Profitbase Gantt Chart](Home)
+### [Go back to landing page](Home)
 
 <details>
 <summary>&nbsp;<img src="https://img.shields.io/badge/-_-0E2A47?style=flat-square" alt="" />&nbsp; <b>Getting started</b></summary>
