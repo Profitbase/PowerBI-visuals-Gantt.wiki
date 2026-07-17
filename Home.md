@@ -1,17 +1,21 @@
-Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pick a section below.
+Welcome to the official documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Explore the sections below to configure and customize your Gantt charts.
+
+---
 
 > [!TIP]
-> Have a question? Check our [Frequently Asked Questions (FAQ)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Frequently-Asked-Questions-(FAQ)) for quick answers to common issues, setups, and licensing questions.
+> Have a question? Check our [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions-(FAQ)) for quick answers to common issues, setups, and licensing questions.
+
+---
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-0E2A47?style=flat-square) &nbsp;Getting started
-- [Getting the visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Getting-the-visual)
-- [Using premium features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features)
-- [Video tutorials](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Video-tutorials)
-- [Security](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Security)
+- [Getting the visual](Getting-the-visual)
+- [Using premium features](Using-Premium-Features)
+- [Video tutorials](Video-tutorials)
+- [Security](Security)
 
 &nbsp;
 
@@ -23,12 +27,12 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-1B5E91?style=flat-square) &nbsp;Data & setup
-- [Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Adding-data-to-the-visual)
-- [Additional columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Additional-columns)
-- [Duration](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Duration)
-- [Progress](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Progress)
-- [Ragged hierarchy](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Ragged-Hierarchy)
-- [Conditions bucket](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditions-bucket)
+- [Adding data to the visual](Adding-data-to-the-visual)
+- [Additional columns](Additional-columns)
+- [Duration](Duration)
+- [Progress](Progress)
+- [Ragged hierarchy](Ragged-Hierarchy)
+- [Conditions bucket](Conditions-bucket)
 
 &nbsp;
 
@@ -38,13 +42,13 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-2E8BAE?style=flat-square) &nbsp;Chart & display
-- [Chart options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Options)
-- [Chart colors](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Chart-Colors)
-- [Data grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Grid)
-- [Column options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options)
-- [Data labels](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Labels)
-- [Gridline options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Gridline-options)
-- [Multi taskbar](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Multi-taskbar)
+- [Chart options](Chart-Options)
+- [Chart colors](Chart-Colors)
+- [Data grid](Data-Grid)
+- [Column options](Column-Options)
+- [Data labels](Data-Labels)
+- [Multi taskbar](Multi-taskbar)
+
 &nbsp;
 
 </td>
@@ -53,12 +57,14 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-43B0C0?style=flat-square) &nbsp;Timeline & dates
-- [Timeline](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Timelines)
-- [Today line](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Today-Line)
-- [Date format](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Date-Format)
-- [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
-- [Focus time](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Set-Focus-time)
-- [Custom date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters)
+- [Timeline](Timelines)
+- [Today line](Today-Line)
+- [Date format](Date-Format)
+- [Days off](Days-Off)
+- [Focus time](Set-Focus-time)
+- [Custom date filters](Custom-date-filters)
+
+&nbsp;
 
 &nbsp;
 
@@ -68,9 +74,13 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-7AB648?style=flat-square) &nbsp;Baselines & dependencies
-- [Baselines (planned start/end)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Baseline-formatting-(Planned-start-end-date))
-- [Manual dependencies](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Manual-dependencies)
-- [Dependency offset](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Manual-dependencies)
+- [Baselines (planned start/end)](Baseline-formatting-(Planned-start-end-date))
+- [Manual dependencies](Manual-dependencies)
+- [Dependency offset](Dependency-Offset)
+
+&nbsp;
+
+&nbsp;
 
 &nbsp;
 
@@ -86,9 +96,13 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-E8A33D?style=flat-square) &nbsp;Milestones & events
-- [Milestones](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Milestones)
-- [Event markers and ranges](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events)
-- [Dynamic event markers](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Dynamic-Event-Markers)
+- [Milestones](Milestones)
+- [Event markers and ranges](Events)
+- [Dynamic event markers](Dynamic-Event-Markers)
+
+&nbsp;
+
+&nbsp;
 
 &nbsp;
 
@@ -106,11 +120,14 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-D9633B?style=flat-square) &nbsp;Toolbar & interaction
-- [Toolbar (zoom, search, filter)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Toolbar-(Zoom,-search-and-filter))
-- [Tooltip (report page)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Tooltip-%E2%80%90-Reportpage)
-- [Expand / collapse all](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Expand-Collapse-All)
-- [Copy data from grid](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Copy-data-from-grid)
-- [Web URL](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Web-URL)
+- [Toolbar (zoom, search, filter)](Toolbar-(Zoom,-search-and-filter))
+- [PDF export](PDF-Export)
+- [Tooltip (report page)](Tooltip-‐-Reportpage)
+- [Expand / collapse all](Expand-Collapse-All)
+- [Copy data from grid](Copy-data-from-grid)
+- [Web URL](Web-URL)
+
+&nbsp;
 
 &nbsp;
 
@@ -122,12 +139,12 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-8A4FA0?style=flat-square) &nbsp;Edit mode `Premium`
-- [Edit mode — custom options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Edit-Mode-%E2%80%90-custom-options)
-- [Group columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Group-Columns)
-- [Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditional-Formatting)
-- [Events](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events) *(also in Milestones & events)*
-- [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off) *(also in Timeline & dates)*
-- [Custom date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters) *(also in Timeline & dates)*
+- [Edit mode — custom options](Edit-Mode-‐-custom-options)
+- [Group columns](Group-Columns)
+- [Conditional formatting](Conditional-Formatting)
+- [Events](Events) *(also in Milestones & events)*
+- [Days off](Days-Off) *(also in Timeline & dates)*
+- [Custom date filters](Custom-date-filters) *(also in Timeline & dates)*
 
 &nbsp;
 
@@ -137,7 +154,11 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 <td valign="top" width="33%">
 
 ### ![](https://img.shields.io/badge/-_-5A6573?style=flat-square) &nbsp;Theming
-- [Theme template](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Theme-template)
+- [Theme template](Theme-template)
+
+&nbsp;
+
+&nbsp;
 
 &nbsp;
 
