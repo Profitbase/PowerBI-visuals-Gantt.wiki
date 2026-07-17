@@ -1,13 +1,27 @@
-## How to use the Conditions bucket
-
-1. Select the Gantt visual on your report canvas.
-2. In the **Build** pane on the right side of Power BI Desktop, scroll down to locate the **Conditions** field bucket.
-3. Drag the columns or measures you want to use for rules into the **Conditions** bucket. You can add multiple fields.
+The **Conditions** data bucket allows you to feed custom fields and measures from your dataset into conditional formatting rules. This lets you dynamically change taskbar colors or styles based on custom logic without showing these fields as columns in your data grid.
 
 ---
 
-## Key Characteristics of the Conditions Bucket
+## How to Use the Conditions Bucket
 
-* **Not drawn on the chart**: Fields in this bucket never show as taskbars, milestones, grid columns, labels, or tooltips.
-* **Aggregates and Measures**: You can drag both standard columns (e.g. text/dates) and calculated measures into this bucket.
-* **No limit**: You can bind as many fields in this bucket as needed to support complex rules.
+### Step 1: Select the Gantt visual
+Click on the Gantt chart visual on your Power BI report canvas to select it.
+
+### Step 2: Locate the Conditions bucket
+In the **Build visual** pane on the right side of Power BI Desktop, scroll down to find the **Conditions** data bucket.
+
+### Step 3: Add your columns or measures
+Drag the fields you want to use for color rules into the **Conditions** bucket. You can add multiple fields.
+
+---
+
+## Characteristics of the Conditions Bucket
+
+### 1. Hidden from the Main Chart
+Fields placed in the Conditions bucket do not draw on the chart. They will not show up as taskbars, milestones, additional columns in the data grid, labels, or hover tooltips.
+
+### 2. Supports Both Columns and Measures
+You can drag both standard columns (such as text categories or date fields) and calculated measures into this bucket to support your rules.
+
+### 3. Bind Unlimited Fields
+There is no limit to the number of fields you can add to the Conditions bucket, allowing you to build complex conditional formatting rules.
