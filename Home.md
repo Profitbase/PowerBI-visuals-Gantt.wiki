@@ -44,8 +44,6 @@ Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pic
 - [Data labels](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Data-Labels)
 - [Gridline options](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Gridline-options)
 - [Multi taskbar](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Multi-taskbar)
-- [Pages (pagination)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Pages)
-
 &nbsp;
 
 </td>
