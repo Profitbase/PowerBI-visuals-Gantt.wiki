@@ -1,6 +1,7 @@
-# PowerBI-visuals-Gantt wiki
-
 Documentation for the **Profitbase Gantt Chart** custom visual for Power BI. Pick a section below.
+
+> [!TIP]
+> Have a question? Check our [Frequently Asked Questions (FAQ)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Frequently-Asked-Questions-(FAQ)) for quick answers to common issues, setups, and licensing questions.
 
 <table>
 <tr>
