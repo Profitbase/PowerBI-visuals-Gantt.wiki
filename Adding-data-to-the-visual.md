@@ -175,11 +175,3 @@ Supplies the descriptive text label printed alongside each dynamic event line.
 `Expected Type: Any`
 
 Accepts values or measures to be used in conditional formatting color rules. This bucket feeds calculations to your color formatting without rendering the raw data values directly.
-
----
-
-### All Buckets Overview
-
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/b629edea-04d8-467e-b24d-007c4b129ce1)
-
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/1b63364b-e0a9-457e-987f-0851f57c1a5d)
