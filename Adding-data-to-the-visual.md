@@ -9,7 +9,7 @@ To build a Gantt chart in Power BI, you assign fields from your dataset to speci
 | **1. Core Fields** | [Tasks and Hierarchy](#tasks-and-hierarchy) | **Yes** | Defines row names and collapsible parent-child groupings | |
 | | [Start Date](#start-date) | **Yes** | Sets the beginning (left edge) of the taskbar | |
 | | [End Date](#end-date) | **Optional** | Sets the end (right edge) of the taskbar (requires Duration if empty) | |
-| | [Duration](#duration) | **Optional** | Defines task length (requires End Date if empty) | [Duration](../Duration) |
+| | [Duration](#duration) | **Optional** | Defines task length (requires End Date if empty) | [Duration](Duration) |
 | **2. Progress Tracking** | [Progress](#progress) | No | Draws progress completion fill inside the taskbars | [Progress](../Progress) |
 | | [Progress Base](#progress-base) | No | Defines baseline comparison values for progress percentages | [Progress](../Progress) |
 | **3. Baselines & Milestones** | [Planned Start and End Date](#planned-start-and-end-date) | No | Draws thin orange baseline bars under taskbars for plan vs. actual | [Baseline Formatting](../Baseline-formatting-(Planned-start-end-date)) |
