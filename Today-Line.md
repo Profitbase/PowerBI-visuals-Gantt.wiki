@@ -1,15 +1,34 @@
-The today line simply shows a line on today's date.
+The **Today Line** setting draws a vertical indicator line across your Gantt timeline to mark the current date, helping report consumers quickly orient themselves relative to ongoing tasks and deadlines.
 
-### Today Line Options
+---
 
-* **Today line:** Master toggle to enable or disable the today line on the Gantt chart.
-* **Display Label:** Toggle to show or hide the text label for the line.
-* **Label:** Enter custom text for the label (defaults to "Today").
-* **Font color:** Select the color for the label text.
-* **Line color:** Select the color of the line.
-* **Transparency (%):** Adjust the opacity of the line (0 is fully solid, 100 is fully transparent).
-* **Border:** Toggle the line's border on or off.
-* **Border Color:** Select the color for the border.
-* **Border Style:** Choose the visual style of the border (e.g., Dashed).
+## Today Line Options
 
-![image](https://github.com/user-attachments/assets/ccdbebd6-c31a-4137-ad2e-1672cd0421e2)
+### Today Line
+The master toggle switch to display or hide the vertical today line on the Gantt chart.
+
+### Display Label
+Toggle to show or hide the text label next to the vertical line.
+
+### Label
+Enter custom text for the line's label (defaults to "Today" if left blank).
+
+### Font Color
+Choose the text color for the label.
+
+### Line Color
+Select the primary fill color of the indicator line.
+
+### Transparency
+Adjust the opacity of the line (0% is fully solid, 100% is completely invisible).
+
+### Border
+Toggle to enable or disable an outline border around the today line.
+
+### Border Color
+Select the color for the line's outline border.
+
+### Border Style
+Choose the visual style of the border line (such as solid, dashed, or dotted).
+
+![Today Line options card in the Format pane](https://github.com/user-attachments/assets/ccdbebd6-c31a-4137-ad2e-1672cd0421e2)
