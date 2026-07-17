@@ -28,6 +28,6 @@ Additional columns display from left to right in the exact order they are stacke
 ### 2. Adjust Column Widths
 You can resize your columns in two ways:
 * **Temporary adjustments:** Click and drag the vertical splitter bars directly on the visual grid to adjust column widths on the fly.
-* **Permanent adjustments:** Set fixed, permanent widths for each column under the [Column Options](../Column-Options) card in the **Format pane**.
+* **Permanent adjustments:** Set fixed, permanent widths for each column under the [Column Options](Column-Options) card in the **Format pane**.
 
 ![Adjusting column widths and layout](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/5a838100-a282-41ba-8e40-7aec06bc0215)
