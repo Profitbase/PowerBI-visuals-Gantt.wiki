@@ -4,8 +4,13 @@ Milestones are used to highlight key dates or project deadlines on your Gantt ch
 
 ## How to Configure Milestones
 
-### Step 1: Add date fields to the Milestones bucket
-To display milestones, drag one or more date fields from your dataset into the **Milestones** data bucket in the **Build visual** pane.
+### Step 1: Set up your milestone data structure
+To support milestones per task row, structure your dataset with separate date columns representing each milestone (for example, "Gate 1 Date" and "Gate 2 Date").
+
+![Dataset structure showing multiple milestone date columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/e438810e-7808-47be-85df-43e48c01e903)
+
+### Step 2: Add date fields to the Milestones bucket
+Drag the date fields you want to use from your dataset into the **Milestones** data bucket in the **Build visual** pane.
 
 ![Milestones displayed on task rows](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/99589949-6f31-4191-b474-793db600c1b4)
 
@@ -14,11 +19,6 @@ By dragging multiple date fields into the **Milestones** bucket, you can show se
 ![Adding multiple date fields to the Milestones bucket](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/e18907c8-f305-4714-b1c2-12d0ec3e8c3e)
 
 ![Multiple milestones displayed on a single task row](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/fc6fb0e4-f1c5-4464-9e97-551d2987c3c5)
-
-### Step 2: Set up your milestone data structure
-To support multiple milestones per task row, structure your dataset with separate date columns representing each milestone (for example, "Gate 1 Date" and "Gate 2 Date").
-
-![Dataset structure showing multiple milestone date columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/e438810e-7808-47be-85df-43e48c01e903)
 
 ### Step 3: Add labels to the Milestone Details bucket
 To display text labels next to your milestone shapes, drag a text field into the **Milestone Details** data bucket in the **Build visual** pane.
