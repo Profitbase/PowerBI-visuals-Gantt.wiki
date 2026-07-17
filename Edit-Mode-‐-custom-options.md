@@ -1,18 +1,30 @@
-Enter this menu by selecting the three ellipsis in the top right corner and selecting "Edit".
+The Edit Mode custom options menu allows report authors to configure advanced visual behaviors, data rules, and layout structures directly within the Gantt visual. You can enter Edit Mode by clicking the ellipsis (`...`) in the top-right corner of the visual container in Power BI and selecting **Edit**.
 
-![image](https://github.com/user-attachments/assets/77112e08-cd81-44b4-87cf-280eab75de18)
+![Entering Edit Mode in Power BI](https://github.com/user-attachments/assets/77112e08-cd81-44b4-87cf-280eab75de18)
 
-The options are explained on separate wiki-pages:
+---
 
-* [Group columns](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Group-Columns)
-* [Events](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Events)
-* [Conditional Formatting](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Conditional-Formatting)
-* [Days off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
-* [Custom Date filters](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Custom-date-filters)
+## 1. Edit Mode Configuration Pages
 
-### Limit rows count
-*Available from version 3.1*
+Once in Edit Mode, you can access the following configuration panels (each detailed in its own dedicated guide):
 
-You can set the number of rows you want to show when you are in Edit Mode in the EditMode Options in the format pane. This will not affect the report for end users, but will be faster to work with for large reports. In the example below we only show the first parent row + all its children. 
+* **[Group Columns](Group-Columns):** Manage multi-level column groupings in the grid.
+* **[Events](Events):** Configure single-date events and event ranges across the timeline.
+* **[Conditional Formatting](Conditional-Formatting):** Create rulesets and color scales to color taskbars dynamically.
+* **[Days Off](Days-Off):** Define working calendars, weekends, and holidays.
+* **[Custom Date Filters](Custom-date-filters):** Create custom date range shortcuts for viewers.
 
-![image](https://github.com/user-attachments/assets/64181574-93ef-41ef-8489-ce895c0ae75b)
+---
+
+## 2. Edit Mode Format Pane Settings
+
+You can customize Edit Mode performance settings in the Power BI **Format** pane under the **EditMode Options** card.
+
+### Limit Row Count
+*(New in Gantt v3.1)*
+
+You can restrict the number of rows rendered on the canvas while you are working in Edit Mode. This setting only applies to the report author's design interface and does not affect the final report layout seen by report viewers. 
+
+Limiting row counts makes the visual significantly faster to work with when designing reports with very large datasets. For example, you can configure the visual to only load the first parent task row and its children.
+
+![Limit row count configuration and rendering result](https://github.com/user-attachments/assets/64181574-93ef-41ef-8489-ce895c0ae75b)
