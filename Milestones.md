@@ -33,12 +33,14 @@ To display text labels next to your milestone shapes, drag a text field into the
 ### 1. Style Individual Milestone Fields
 If you have added multiple milestone date fields to your visual (for example, `Milestone` and `Milestone 2`), the **Milestone** settings card in the Format pane will display separate, expandable sub-cards for each milestone field. This allows you to customize the styling of each milestone field independently.
 
-![Milestone card showing separate sub-cards for each milestone field](assets/milestone_collapsed_subcards.png)
+![Milestone card showing separate sub-cards for each milestone field](https://github.com/user-attachments/assets/e8196b40-6bc5-4bec-ae19-5d7b1a237301)
+
 
 ### 2. Milestone Styling Options
 Expand an individual milestone's sub-card to access its design controls:
 
-![Expanded milestone sub-card settings in the Format pane](assets/milestone_expanded_options.png)
+![Expanded milestone sub-card settings in the Format pane](https://github.com/user-attachments/assets/8edd33f4-9ba6-42e5-8726-4a872b35b802)
+
 
 Customize the milestone styling using the following settings:
 * **Show Label:** Toggle to display or hide the text label next to the milestone shape on the timeline. *Note: Text labels will only render if you have mapped a field in the **Milestone Details** data bucket.*
