@@ -2,25 +2,25 @@ Custom date filters let you add predefined date ranges or shortcuts to the top o
 
 ---
 
-## Defining Your Custom Filters
+## 1. Custom Date Filter Types
 
 You can configure three different types of date filters in **Edit Mode**:
 
 ![Custom Date Filter Types](https://github.com/user-attachments/assets/256550d8-f560-4445-8d15-aa9ab94b0836)
 
-### 1. Specific Date
+### Specific Date
 Jumps the timeline scroll position directly to a single, chosen date.
 * *Example:* Jump to `Jan 1st 2025` to inspect the project at the start of the year.
 
 ![Specific Date Setup](https://github.com/user-attachments/assets/54eec405-900b-4fe9-85c4-62cd4cece20c)
 
-### 2. Date Range
+### Date Range
 Filters the timeline to show only the tasks that occur between two fixed dates.
 * *Example:* Display only tasks falling within `Q1` (from `01/01/2025` to `31/03/2025`).
 
 ![Date Range Setup](https://github.com/user-attachments/assets/a3607292-956b-4083-896a-0a8253826276)
 
-### 3. Dynamic Date Range (Relative Dates)
+### Dynamic Date Range (Relative Dates)
 Creates a moving filter range based on a reference date (such as Today, the start of the current week, the start of the current month, or the start of the current year).
 * *Example:* Show a window of the `Next 75 days` from `Today`. As time moves forward, the filter window moves with it automatically.
 
@@ -28,10 +28,9 @@ Creates a moving filter range based on a reference date (such as Today, the star
 
 ---
 
-## Enabling Filters for Viewers
+## 2. Enabling Custom Filters
 
-Once you have created your custom filters, you need to toggle them on to display them on the report canvas:
-
+Once you have created your custom filters in Edit Mode, you need to toggle them on to display them on the report canvas:
 1. Select the Gantt visual and open the Power BI **Format Pane** on the right.
 2. Expand the **Custom Filters** card.
 3. Switch the **Show Custom Filters** toggle to **On**.
@@ -40,7 +39,7 @@ Once you have created your custom filters, you need to toggle them on to display
 
 ---
 
-## How Report Viewers Use Custom Filters
+## 3. How Report Viewers Use Custom Filters
 
 When enabled, a **Select Custom Filter** dropdown appears in the visual's top toolbar:
 
