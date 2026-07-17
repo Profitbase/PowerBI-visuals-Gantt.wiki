@@ -1,24 +1,42 @@
-Normal expanded hierarchy:
+The **Multi Taskbar** setting controls how child tasks are visualized on parent (summary) rows when your hierarchy is collapsed. Instead of rendering a single continuous summary bar, it allows you to see the individual timelines and gaps of all underlying child tasks directly on the collapsed parent row.
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/d3b47a0d-0af4-48f0-b9ef-1a9f7ed1afb5)
+---
 
+## 1. Comparing Hierarchy Behaviors
 
-Normal collapsed hierarchy:
+### Standard Summary Bar (Multi Taskbar Off)
+By default, when a parent row is collapsed, it displays a single summary bar that spans the entire range from the start date of the earliest child task to the end date of the latest child task. Any chronological gaps between tasks are hidden.
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/a9d00dc6-23da-4a6a-816e-e7572f5e2552)
+**Expanded View:**
+![Standard expanded hierarchy layout](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/d3b47a0d-0af4-48f0-b9ef-1a9f7ed1afb5)
 
+**Collapsed View:**
+![Standard collapsed hierarchy with a single continuous summary bar](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/a9d00dc6-23da-4a6a-816e-e7572f5e2552)
 
+### Multi Taskbar Enabled (Multi Taskbar On)
+When you enable Multi Taskbar, collapsing a parent row displays each child taskbar on that single parent row, preserving their individual start/end times.
 
-Multi taskbar collapsed hierarchy,where each underlying task is shown as part of the collapsed parent:
+**Collapsed View (Multi Taskbar On):**
+![Collapsed parent row displaying individual child taskbars](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/120f0b0b-519a-4dcc-b205-9eace2a04a8f)
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/120f0b0b-519a-4dcc-b205-9eace2a04a8f)
+![Format settings card showing Multi Taskbar option](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/5e5c9f81-e41f-42a0-96a7-f0cb8b9b0a5f)
 
+#### Visualizing Schedule Gaps
+If there are chronological gaps between the child tasks:
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/5e5c9f81-e41f-42a0-96a7-f0cb8b9b0a5f)
+![Child tasks with gaps on the timeline](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/82f67442-92ae-4404-ae36-d9ab1bb505a0)
 
-If there are gaps in time in the underlying child tasks like this:
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/82f67442-92ae-4404-ae36-d9ab1bb505a0)
+The collapsed parent bar will show the gaps clearly rather than combining them into a single solid bar:
 
-The parent bar will look like this when collapsed:
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/f9ab5bdd-4cca-4bcf-a414-4a2561a2391b)
+![Collapsed parent bar showing gaps between child tasks](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/f9ab5bdd-4cca-4bcf-a414-4a2561a2391b)
 
+---
+
+## 2. Formatting Options
+
+### Multi Taskbar Toggle
+You can enable this setting in the Format pane:
+1. Select the Gantt visual.
+2. Open the **Format** pane.
+3. Locate and expand the **Chart Options** card.
+4. Toggle the **Multi Taskbar** setting to **On** (default is Off).
