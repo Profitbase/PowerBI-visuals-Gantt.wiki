@@ -1,177 +1,148 @@
-You add data to the visual by dragging and dropping fields from the Power BI data model onto the different buckets in the **Build visual** pane.
+To build a Gantt chart in Power BI, you assign fields from your dataset to specific data buckets in the **Build visual** pane. This guide provides an overview of each data bucket, what type of data it expects, and how it impacts the layout and features of your chart.
 
-| Category | Data Bucket | Expected Data Type | Required? | Purpose |
+| Category | Data Bucket | Recommended Data Type | Required? | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Core Setup** | [Tasks and Hierarchy](#tasks-and-hierarchy) | `Text / Category` | **Yes** | Defines row names and collapsible parent-child groupings |
-| | [Start Date](#start-date) | `Date / DateTime` | **Yes** | Sets the beginning (left edge) of the taskbar |
-| | [End Date](#end-date) | `Date / DateTime` | **Optional** | Sets the end (right edge) of the taskbar (requires Duration if empty) |
-| | [Duration](#duration) | `Numeric / Integer` | **Optional** | Defines task length (requires End Date if empty) |
-| **2. Progress** | [Progress](#progress) | `Numeric (0–1)` | No | Draws progress completion fill inside the taskbars |
-| | [Progress Base](#progress-base) | `Numeric / Date` | No | Defines baseline comparison values for progress percentages |
-| **3. Baselines & Milestones** | [Planned Start / End Date](#planned-start-and-end-date) | `Date / DateTime` | No | Draws thin orange baseline bars under taskbars for plan vs. actual |
-| | [Milestones](#milestones) | `Date / DateTime` | No | Places milestone shapes (diamonds, circles) on specific dates |
-| | [Milestone Details](#milestone-details) | `Text / Value` | No | Supplies labels and tooltip text for milestones |
-| **4. Connections & Links** | [Primary Connect To](#primary-connect-to) | `Text (Task ID)` | No | Draws dependency connector lines from predecessor tasks |
-| | [Primary Connect Type](#primary-connect-type) | `Text (FS, SS, etc.)` | No | Sets the relationship type of the dependency connector line |
-| **5. Grid & Customization** | [Additional Columns](#additional-columns) | `Any` | No | Renders extra columns in the data grid beside task names |
-| | [Tooltip Fields](#tooltip-fields) | `Any` | No | Appends custom fields to the task hover tooltips |
-| | [Data Labels](#data-labels) | `Any` | No | Displays fields as text annotations on or next to the taskbars |
-| **6. Events & Rules** | [Dynamic Event](#dynamic-event) | `Date / DateTime` | No | Places dynamic vertical event lines across the timeline |
-| | [Dynamic Event Label](#dynamic-event-label) | `Text` | No | Captions the dynamic vertical event lines |
-| | [Conditions](#conditions) | `Any` | No | Supplies values to conditional formatting rules |
+| **1. Core Fields** | [Tasks and Hierarchy](#tasks-and-hierarchy) | Text / Category | **Yes** | Defines row names and collapsible parent-child groupings |
+| | [Start Date](#start-date) | Date / Time | **Yes** | Sets the beginning (left edge) of the taskbar |
+| | [End Date](#end-date) | Date / Time | **Optional** | Sets the end (right edge) of the taskbar (requires Duration if empty) |
+| | [Duration](#duration) | Number / Integer | **Optional** | Defines task length (requires End Date if empty) |
+| **2. Progress Tracking** | [Progress](#progress) | Number (0 to 1) | No | Draws progress completion fill inside the taskbars |
+| | [Progress Base](#progress-base) | Number / Date | No | Defines baseline comparison values for progress percentages |
+| **3. Baselines & Milestones** | [Planned Start and End Date](#planned-start-and-end-date) | Date / Time | No | Draws thin orange baseline bars under taskbars for plan vs. actual |
+| | [Milestones](#milestones) | Date / Time | No | Places milestone shapes (diamonds, circles) on specific dates |
+| | [Milestone Details](#milestone-details) | Text / Value | No | Supplies labels and tooltip text for milestones |
+| **4. Connections & Dependencies** | [Primary Connect To](#primary-connect-to) | Text (Task ID) | No | Draws dependency connector lines from predecessor tasks |
+| | [Primary Connect Type](#primary-connect-type) | Text (FS, SS, etc.) | No | Sets the relationship type of the dependency connector line |
+| **5. Visual Customization & Tooltips** | [Additional Columns](#additional-columns) | Any | No | Renders extra columns in the data grid beside task names |
+| | [Tooltip Fields](#tooltip-fields) | Any | No | Appends custom fields to the task hover tooltips |
+| | [Data Labels](#data-labels) | Any | No | Displays fields as text annotations on or next to the taskbars |
+| **6. Events & Conditions** | [Dynamic Event](#dynamic-event) | Date / Time | No | Places dynamic vertical event lines across the timeline |
+| | [Dynamic Event Label](#dynamic-event-label) | Text | No | Captions the dynamic vertical event lines |
+| | [Conditions](#conditions) | Any | No | Supplies values to conditional formatting rules |
 
 ---
 
-## 1. Core Fields (Required to Build a Chart)
+## 1. Core Fields
 
-These fields are the minimum needed to render the rows and bars on your timeline.
+These fields are the minimum setup required to render rows and taskbars on your timeline.
 
 ### Tasks and Hierarchy
-`Expected Type: Any`
+* **Suggested Data Type:** Text or Category
 
-Add a text field here to display names in the first column of the data grid. Dragging multiple fields into this bucket automatically creates a collapsible row hierarchy of grouped tasks (e.g., *Phase* then *Task*).
-
-***
+Add a text field here to display names in the first column of the data grid. Dragging multiple fields into this bucket automatically creates a collapsible hierarchy of grouped tasks (for example, grouping by *Phase* and then by *Task*).
 
 ### Start Date
-`Expected Type: Date`
+* **Suggested Data Type:** Date or Date/Time
 
-Field defining the start point of each taskbar in the chart. 
-* _This field must be a Date or Date/Time._
-
-***
+This field defines the beginning point of each taskbar on the timeline.
 
 ### End Date
-`Expected Type: Date`
+* **Suggested Data Type:** Date or Date/Time
 
-Field defining the end point of the bar. If this is left empty, tasks will be represented as milestone shapes (dots) on their start dates unless a **Duration** is supplied.
-* _This field must be a Date or Date/Time._
-
-***
+This field defines the ending point of the taskbar. If you leave this empty, the task will be represented as a milestone shape (such as a dot) on its start date, unless you provide a **Duration**.
 
 ### Duration
-`Expected Type: Numeric`
+* **Suggested Data Type:** Number
 
-An alternative to using an *End Date*. If your task starts at the *Start Date* and lasts for a set length of time (e.g., 2 weeks), place the duration field here and configure the **Duration Unit** (seconds to years) in the Format pane.
+An alternative to using an *End Date*. If your task starts at the *Start Date* and lasts for a set length of time (such as 2 weeks), place the duration field here. You can configure the duration unit (ranging from seconds to years) in the Formatting pane.
 
-![image](https://user-images.githubusercontent.com/82056309/194148283-58e13a4b-c9f6-4fca-991f-3e4c678272e5.png)
+![Duration configuration example](https://user-images.githubusercontent.com/82056309/194148283-58e13a4b-c9f6-4fca-991f-3e4c678272e5.png)
 
 ---
 
 ## 2. Progress Tracking
 
 ### Progress
-`Expected Type: Numeric`
+* **Suggested Data Type:** Number (between `0` and `1`)
 
-Add a field here to display progress fills inside the taskbars on the chart.
-* _Field must be a value between 0 and 1._
+Add a field here to display progress completion fills directly inside the taskbars. For example, a value of `0.5` represents a 50% completed task.
 
-![image](https://user-images.githubusercontent.com/82056309/194149456-61f5dc94-a9b7-46bb-ace8-893f78dba861.png)
-
-***
+![Progress tracking bar fill](https://user-images.githubusercontent.com/82056309/194149456-61f5dc94-a9b7-46bb-ace8-893f78dba861.png)
 
 ### Progress Base
-`Expected Type: Numeric / Date`
+* **Suggested Data Type:** Number or Date
 
 Add a field here to display progress against a target baseline. You can use a single numeric field, or two date fields to define a progress start and end window.
-* _Field must be a number or a pair of dates._
 
 ---
 
 ## 3. Baselines & Milestones
 
 ### Planned Start and End Date
-`Expected Type: Date`
+* **Suggested Data Type:** Date or Date/Time
 
-Add fields here to show when a task was originally planned to start and end. This draws a thin, distinct baseline bar directly beneath each actual task bar for tracking plan vs. actual.
-* _Fields must be Dates or Date/Times._ 
+Add fields here to show when a task was originally scheduled to start and end. This draws a thin, distinct baseline bar directly beneath each actual taskbar, making it easy to track plan vs. actual performance.
 
-![image](https://user-images.githubusercontent.com/82056309/194150785-f3068b9a-c679-4097-a08c-47ceb6762bd3.png)
-
-***
+![Planned versus actual timeline bars](https://user-images.githubusercontent.com/82056309/194150785-f3068b9a-c679-4097-a08c-47ceb6762bd3.png)
 
 ### Milestones
-`Expected Type: Date`
+* **Suggested Data Type:** Date or Date/Time
 
-Add date fields to show milestones on tasks. You can add multiple fields to this bucket if a task has several milestone dates. Milestones display as shapes (diamonds, circles, etc.) on specific dates.
-* _Fields must be Dates or Date/Times._
+Add date fields to show milestones on tasks. You can add multiple fields to this bucket if a task has several key dates. Milestones display as distinct shapes (such as diamonds or circles) on specific dates.
 
-![image](https://user-images.githubusercontent.com/82056309/194153335-ed9393e2-211f-4869-ba1d-840dc05c2f8b.png)
-
-***
+![Milestone icons on timeline](https://user-images.githubusercontent.com/82056309/194153335-ed9393e2-211f-4869-ba1d-840dc05c2f8b.png)
 
 ### Milestone Details
-`Expected Type: Any`
+* **Suggested Data Type:** Any
 
-Fields mapped here are matched by position to the dates in the **Milestones** bucket. They supply the labels or tooltip descriptions for those milestones.
+Fields placed here are matched by position to the dates in the **Milestones** bucket. They supply the labels or hover tooltip descriptions for those milestones.
 
-![image](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/018a3d0b-cbf2-4cdc-bdd5-bdf7335a97d7)
+![Milestone labels and details example](https://github.com/Profitbase/PowerBI-visuals-Gantt/assets/82056309/018a3d0b-cbf2-4cdc-bdd5-bdf7335a97d7)
 
 ---
 
 ## 4. Connections & Dependencies
 
 ### Primary Connect To
-`Expected Type: Text`
+* **Suggested Data Type:** Text (Task ID)
 
-Add a task ID or task name reference here to display dependency connector lines. If one task is dependent on another, it draws a line linking the predecessor to the successor.
-* _Field must be a text-based reference to the predecessor task's unique ID._
+Add a task ID or task name reference here to display dependency connector lines. If one task is dependent on another, a line will draw linking the predecessor task to the successor task.
+* *Note: The field must reference the predecessor task's unique ID.*
 
-![image](https://user-images.githubusercontent.com/82056309/194154282-55f26f8c-312c-4dba-84b5-2c3e2939ab60.png)
-
-***
+![Task dependency lines](https://user-images.githubusercontent.com/82056309/194154282-55f26f8c-312c-4dba-84b5-2c3e2939ab60.png)
 
 ### Primary Connect Type
-`Expected Type: Text`
+* **Suggested Data Type:** Text
 
-Specifies how the connector line behaves. 
-* _Field must be a text string matching one of the following link codes: `FS`, `FF`, `SS`, `SF` (or their long names: `FinishStart`, `FinishFinish`, `StartStart`, `StartFinish`)._
+Specifies the type of relationship and how the connector line behaves. 
+* *Note: The field must match one of the link codes: `FS` (Finish-to-Start), `FF` (Finish-to-Finish), `SS` (Start-to-Start), `SF` (Start-to-Finish), or their corresponding long names.*
 
 ---
 
 ## 5. Visual Customization & Tooltips
 
 ### Additional Columns
-`Expected Type: Any`
+* **Suggested Data Type:** Any
 
-Fields added here will display as extra data columns in the left table grid beside your task names.
-
-***
+Fields added here will display as extra columns in the data grid on the left side, right next to your task names.
 
 ### Tooltip Fields
-`Expected Type: Any`
+* **Suggested Data Type:** Any
 
-Add fields here to append extra custom data rows to the tooltip pop-up when users hover over bars in the chart.
-
-***
+Add fields here to include custom data in the popup tooltip that appears when users hover over bars on the chart.
 
 ### Data Labels
-`Expected Type: Any`
+* **Suggested Data Type:** Any
 
-Add fields here to display text labels directly on or next to the taskbars. If multiple fields are added, the visual separates them with a divider (e.g. `|` or `,`).
+Add fields here to display text labels directly on or next to the taskbars. If multiple fields are added, the visual separates them with a divider (such as `|` or `,`).
 
-![image](https://user-images.githubusercontent.com/82056309/194156481-60e37a06-1bd1-4654-a722-3c16bfc69a9c.png)
+![Data labels on timeline bars](https://user-images.githubusercontent.com/82056309/194156481-60e37a06-1bd1-4654-a722-3c16bfc69a9c.png)
 
 ---
 
 ## 6. Events & Conditions
 
 ### Dynamic Event
-`Expected Type: Date`
+* **Suggested Data Type:** Date or Date/Time
 
 Add a date field here to draw vertical event lines across the timeline dynamically based on dates in your dataset.
-* _Field must be a Date or Date/Time._
-
-***
 
 ### Dynamic Event Label
-`Expected Type: Text`
+* **Suggested Data Type:** Text
 
-Supplies the descriptive text label printed alongside each dynamic event line.
-
-***
+Provides the descriptive text label printed alongside each dynamic event line.
 
 ### Conditions
-`Expected Type: Any`
+* **Suggested Data Type:** Any
 
-Accepts values or measures to be used in conditional formatting color rules. This bucket feeds calculations to your color formatting without rendering the raw data values directly.
+Accepts fields or measures to be used in conditional formatting rules (e.g., custom color rules). This bucket feeds calculations to your color formatting without showing the raw data values directly on the chart.
