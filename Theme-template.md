@@ -27,6 +27,11 @@ Copy the JSON structure below and paste it into your Power BI `.json` theme file
   "visualStyles": {
     "powerBiVisualsGanttDF45C9AD71594918A1FE8463F5F57380": {
       "*": {
+        "license": [
+          {
+            "licenseKey": "#some_license_key"
+          }
+        ],
         "columnOptions": [
           {
             "visibleColumnsCount": 1,
@@ -307,4 +312,5 @@ Copy the JSON structure below and paste it into your Power BI `.json` theme file
     }
   }
 }
+
 ```
