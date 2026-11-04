@@ -10,9 +10,9 @@ The high contrast colors are applied to:
 
 - Toolbar
 - [Legend](Legend) panel
-- [[Edit Mode](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Edit-Mode-%E2%80%90-custom-options)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Edit-Mode-%E2%80%90-custom-options) panels
-- Event markers and [[Dynamic Event Markers](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Dynamic-Event-Markers)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Dynamic-Event-Markers)
-- [[Days Off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off)
+- [Edit Mode](Edit-Mode-%E2%80%90-custom-options) panels
+- Event markers and [Dynamic Event Markers](Dynamic-Event-Markers)
+- [Days Off](Days-Off)
 - The landing page shown before data is added
 
 ---
