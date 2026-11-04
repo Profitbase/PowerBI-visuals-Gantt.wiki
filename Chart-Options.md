@@ -10,6 +10,7 @@ You can configure the following basic layout and design options in the Format pa
 * **Row Height:** Sets the height of each row in the grid and timeline in pixels.
 * **Default expand rows:** Choose whether parent tasks are expanded or collapsed by default when first opening the report.
 * **Default expand to level:** Sets how many levels of the task hierarchy are expanded by default.
+- **Store Expansion State:** Remembers which rows are expanded or collapsed and restores them after a reload or page switch. (*available from v3.2*)
 * **Show Grid:** Toggle to show or hide horizontal grid lines in the data table.
 * **Show Timeline Grid:** Toggle to show or hide vertical and horizontal background grid lines on the timeline chart area.
 * **Grid color / Timeline Grid Color:** Sets the line color of the grid lines.
@@ -28,6 +29,19 @@ You can configure the following basic layout and design options in the Format pa
 * Set **Default expand to level** to `0` to only show the root level parent tasks, keeping sub-tasks collapsed.
 
 ![Default expand rows settings and results](https://github.com/user-attachments/assets/eb7ddb9a-efd4-4a00-b626-c2257a64879d)
+
+---
+
+### Store Expansion State (*available from v3.2*)
+
+Turn **Store Expansion State** ON to keep rows expanded or collapsed the way you left them. The visual remembers the state when you:
+
+- Expand or collapse a single row
+- Use [Expand/Collapse All](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Expand-Collapse-All)
+
+The stored state is restored when the report is reloaded or when you switch back from another report page.
+
+**Working with Default expand rows:** *Default expand rows* and *Default expand to level* decide how the rows look the first time the report opens. After you expand or collapse a row, the stored state is used instead.
 
 ---
 
