@@ -27,7 +27,7 @@ The Excel file keeps the data grid as it is shown in the visual:
 - **Dates:** Exported as Excel dates, so you can sort, filter and calculate with them.
 - **Number formats:** Numbers keep the format strings from your model.
 - **Header colors:** Column headers keep the colors set in the Format pane.
-- **WBS codes:** Included when the [[WBS column](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options#wbs-column)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options#wbs-column) is turned on.
+- **WBS codes:** Included when the [WBS column](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options#wbs-column) is turned on.
 
 
 ---
