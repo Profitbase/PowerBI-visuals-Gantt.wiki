@@ -32,5 +32,13 @@ Choose how duration is calculated and aggregated for parent (group) rows:
 * **Start to End:** Calculates parent row duration as the simple chronological span from the earliest child task's start date to the latest child task's end date.
 * **Sum of children:** Aggregates parent duration as the mathematical sum of the duration values of all its direct child tasks. This is useful for tracking total person-hours or total effort spent across multiple parallel tasks.
 
-### Exclude blanks (_available from v3.2_)
-Toggle this switch to **On** to ignore tasks with empty or null duration values when aggregating parent row durations (especially when using the *Sum of children* calculation method).
+Both methods respect **Include last day** and the days excluded in [Days Off](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Days-Off).
+
+### Exclude blanks (*available from v3.2*)
+
+Toggle this switch to **On** to skip the gaps between child tasks when calculating the parent duration.
+
+- **Off (Default):** Days between child tasks count towards the parent duration.
+- **On:** Only days covered by a child task count. Gaps where no child task is running are left out.
+
+**Example:** Task A runs Monday–Tuesday and Task B runs Thursday–Friday. With *Start to End*, the parent spans Monday–Friday. With **Exclude blanks** On, Wednesday is not counted.
