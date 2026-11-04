@@ -1,5 +1,6 @@
-The **PDF export** feature allows report authors and viewers to export the entire Gantt chart—including the data grid and the full timeline—into a single-page PDF document that matches your on-screen visual styling.
+The **PDF export** feature allows report authors and viewers to export the entire Gantt chart—including the data grid and the full timeline—into a single-page PDF document that matches your on-screen visual styling. (*available from v3.2*, `Premium`)
 
+> **Note:** Without a valid Premium license, the PDF export button is disabled. See [Using Premium Features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features).
 ---
 
 ## How to Export Your Gantt Chart to PDF
@@ -26,7 +27,18 @@ Click the **PDF export** button on the top-left toolbar of the Gantt chart. Powe
 * **Single-Page Fit:** The export automatically sizes the PDF page to fit the entire chart. It will not split your Gantt chart across multiple pages.
 * **Exports All Rows:** Every row in your project is exported, including those currently scrolled out of view.
 * **Timeline Preservation:** The PDF maintains the exact Year / Month / Week / Day scale active on your screen.
-* **Maintains Styling:** The export preserves your custom bar colors, milestone shapes, grid formatting, and markers (such as days-off, today line, and baselines).
+- **Maintains Styling:** The export matches your Format pane settings and includes:
+  - Data grid, including [WBS codes](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Column-Options#wbs-column)
+  - Timeline
+  - Task bars and milestones, with their colors and shapes
+  - [Legend](<link>) panel
+  - Data labels
+  - Baselines
+  - Dependencies
+  - Events
+  - Days off
+  - Today line
+  - [Web links](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Web-URL), which stay clickable in the PDF
 
 ---
 
