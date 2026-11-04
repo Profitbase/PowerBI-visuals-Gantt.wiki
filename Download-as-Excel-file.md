@@ -14,7 +14,7 @@ Select the Gantt visual and open the **Format** pane. Expand the **Download as E
 Click the **Download as Excel file** button on the visual. The file is saved to your downloads folder.
 
 
-> **Note:** Without a valid Premium license, the button is disabled. See [[Using Premium Features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features)](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features).
+> **Note:** Without a valid Premium license, the button is disabled. See [Using Premium Features](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/Using-Premium-Features).
 
 ---
 
