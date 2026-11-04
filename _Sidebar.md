@@ -32,6 +32,8 @@
 - [Column options](Column-Options)
 - [Data labels](Data-Labels)
 - [Multi taskbar](Multi-taskbar)
+- [Legend](Legend)
+
 
 </details>
 
@@ -74,6 +76,8 @@
 - [Expand / collapse all](Expand-Collapse-All)
 - [Copy data from grid](Copy-data-from-grid)
 - [Web URL](Web-URL)
+- [Download as Excel file](Download-as-Excel-file)
+
 
 </details>
 
@@ -93,5 +97,6 @@
 <summary>&nbsp;<img src="https://img.shields.io/badge/-_-5A6573?style=flat-square" alt="" />&nbsp; <b>Theming</b></summary>
 
 - [Theme template](Theme-template)
+- [High contrast](High-contrast)
 
 </details>
