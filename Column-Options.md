@@ -32,3 +32,36 @@ Supplies any additional fields you want to view as separate grid columns.
 Here is the result showing **3 columns** visible, with widths set individually:
 
 ![Gantt Data Grid with 3 columns](https://user-images.githubusercontent.com/82056309/194158354-dab8bd25-bc26-4fe3-82b0-26bf17978342.png)
+
+### WBS Column
+
+Turn on **Show WBS Column** to add a Work Breakdown Structure (WBS) column to the data grid. The column gives every task a numbered code based on where it sits in the hierarchy, so you can refer to a task by its code (e.g. *2.3.1*) instead of its name.
+
+- **Show WBS Column**: Toggle (`On`/`Off`). Adds the WBS column to the data grid. *Default is Off.*
+- **WBS Column Width (px)**: Sets the width of the WBS column.
+
+**How codes are built**
+
+Each hierarchy level adds one number to the code. Top-level tasks are numbered 1, 2, 3 and so on, and each child continues its parent's code:
+
+| WBS | Task |
+|---|---|
+| 1 | Planning |
+| 1.1 | Requirements |
+| 1.2 | Design |
+| 2 | Execution |
+| 2.1 | Build |
+| 2.1.1 | Backend |
+
+**Sorting**
+
+Click the WBS column header to sort by WBS code. Codes sort in hierarchy order, so 1.10 comes after 1.9.
+
+**Where WBS codes appear**
+
+WBS codes are included in:
+- Tooltips
+- Excel export
+- [PDF Export](https://github.com/Profitbase/PowerBI-visuals-Gantt/wiki/PDF-Export)
+
+> **Note:** Available from version 3.2.0.0.
